@@ -1,0 +1,67 @@
+:root {
+  --color-primaty-white: #ffffff;
+  --color-primary-blue: #2b7fff;
+  --color-primary-dark-blue: #011c44;
+
+  --color-secondary-dark-grey: #4a4a4a;
+  --color-secondary-light-grey: #747272;
+  --color-seconday-dark-blue: #011f4a;
+  --color-secondary-yellow: #ffd02b;
+}
+
+/* Body */
+body {
+  color: var(--color-primary-dark-blue);
+}
+ul {
+  list-style-type: none;
+}
+
+.link {
+  color: var(--color-primary-dark-blue);
+}
+
+.link:hover {
+  color: var(--color-primary-blue);
+}
+
+.hero-title {
+  color: var(--color-primary-blue);
+}
+
+.call-button {
+  background-color: var(--color-primary-blue);
+  color: var(--color-primaty-white);
+}
+
+.call-button:hover {
+  background-color: transparent;
+  color: var(--color-seconday-dark-blue);
+}
+
+.comment {
+  color: var(--color-secondary-dark-grey);
+}
+
+.section-title {
+  color: var(--color-primary-dark-blue);
+}
+.section-title .accent {
+  color: var(--color-primary-blue);
+}
+
+/* Advantages */
+.advantages-text {
+  color: #000000;
+}
+
+/* Procedures section */
+.procedures-names {
+  color: gray;
+}
+
+/* footer */
+.footer-nav {
+  background-color: var(--color-primary-dark-blue);
+  color: var(--color-primaty-white);
+}

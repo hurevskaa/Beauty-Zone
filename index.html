@@ -5,17 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Beauty Zone</title>
   </head>
+  <link rel="stylesheet" href="./css/styles.css" />
   <body>
     <header>
       <nav>
         <a href="#"></a>
         <img src="./Images/logo.svg" alt="Логотип" />
         <ul>
-          <li><a href="#about-section">Про нас</a></li>
-          <li><a href="why-us-section">Чому ми</a></li>
-          <li><a href="#procedures-section">Наші процедури</a></li>
-          <li><a href="#contacts-section">Контакти</a></li>
-          <li><a href="#"></a></li>
+          <li><a class="link" href="#about-section">Про нас</a></li>
+          <li><a class="link" href="#advantages">Чому ми</a></li>
+          <li><a class="link" href="#procedures-section">Наші процедури</a></li>
+          <li><a class="link" href="#contacts-section">Контакти</a></li>
+          <li><a class="link" href="#"></a></li>
           <!-- phone logo -->
           <li>
             <a href="#"></a>
@@ -29,14 +30,18 @@
       </nav>
     </header>
     <main>
-      <section id="">
+      <section>
         <p>Косметологічна клініка</p>
-        <h1>Beauty Zone</h1>
-        <button type="button">Замовити дзвінок</button>
-        <p>Запишись та отримай безкоштовну консультацію нашого косметолога</p>
+        <h1 class="hero-title">Beauty Zone</h1>
+        <button class="call-button" type="button">Замовити дзвінок</button>
+        <p class="comment">
+          Запишись та отримай безкоштовну консультацію нашого косметолога
+        </p>
       </section>
       <section id="about-section">
-        <h2>Перевтілюйтесь в beauty zone!</h2>
+        <h2 class="section-title">
+          Перевтілюйтесь в <span class="accent">beauty zone!</span>
+        </h2>
         <p>
           Наша косметологічна клініка пропонує вам професійні послуги з догляду
           за шкірою обличчя та тіла.
@@ -52,9 +57,11 @@
           alt="Жінка після операції"
         />
       </section>
-      <section id="why-us-section">
-        <h2>Чому люди обирають нас</h2>
-        <ul>
+      <section id="advantages">
+        <h2 class="section-title">
+          Чому люди <span class="accent">обирають нас</span>
+        </h2>
+        <ul class="advantages-text">
           <li>
             Всі наші косметологи мають вищу медичну освіту та стаж роботи від 5
             років
@@ -70,8 +77,10 @@
         </ul>
       </section>
       <section id="procedures-section">
-        <h2>Наші процедури</h2>
-        <ul>
+        <h2 class="section-title">
+          Наші <span class="accent">процедури</span>
+        </h2>
+        <ul class="procedures-names">
           <li>
             <article>
               <h3>Маски для обличчя</h3>
@@ -99,7 +108,7 @@
         </ul>
       </section>
       <section id="contacts-section">
-        <h2>Як нас знайти</h2>
+        <h2 class="section-title">Як нас <span class="accent">знайти</span></h2>
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.9400613933917!2d30.5181289!3d50.4422171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cef8b5f6338d%3A0x25c7f06ad686451c!2z0LHRg9C70YzQstCw0YAg0KLQsNGA0LDRgdCwINCo0LXQstGH0LXQvdC60LAsIDUsINCa0LjRl9CyLCAwMjAwMA!5e0!3m2!1suk!2sua!4v1797279140669!5m2!1suk!2sua"
           width="605"
@@ -116,20 +125,29 @@
         <a href="#"></a>
         <img src="./Images/logo.svg" alt="Логотип" />
         <ul>
-          <li><a href="#">Про нас</a></li>
-          <li><a href="#">Чому ми</a></li>
-          <li><a href="#">Наші процедури</a></li>
-          <li><a href="#">Контакти</a></li>
+          <li><a class="footer-nav" href="#">Про нас</a></li>
+          <li><a class="footer-nav" href="#">Чому ми</a></li>
+          <li><a class="footer-nav" href="#">Наші процедури</a></li>
+          <li><a class="footer-nav" href="#">Контакти</a></li>
         </ul>
       </nav>
       <address>
         <ul>
-          <li><a href="tel:++ 380960000007">+ 38 (096) 000 00 07</a></li>
           <li>
-            <a href="mailto:beautyzone@gmail.com">beautyzone@gmail.com</a>
+            <a class="footer-nav" href="tel:++ 380960000007"
+              >+ 38 (096) 000 00 07</a
+            >
           </li>
           <li>
-            <a href="https://maps.app.goo.gl/PBww7UbyKefWkb5v5" target="_blank"
+            <a class="footer-nav" href="mailto:beautyzone@gmail.com"
+              >beautyzone@gmail.com</a
+            >
+          </li>
+          <li>
+            <a
+              class="footer-nav"
+              href="https://maps.app.goo.gl/PBww7UbyKefWkb5v5"
+              target="_blank"
               >Україна, м. Київ, вул. Тараса Шевченка 5</a
             >
           </li>
@@ -144,8 +162,10 @@
             <!-- instagram logo -->
           </li>
           <li>
-            <a href="#" target="_blank">Політика конфіденційності</a>
-            <p>© 2022 Дані захищені</p>
+            <a class="footer-nav" href="#" target="_blank"
+              >Політика конфіденційності</a
+            >
+            <p style="color: #747272">© 2022 Дані захищені</p>
           </li>
         </ul>
       </address>
